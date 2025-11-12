@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Online - Tony’s Pizza Palace</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 40px;
+    }
+
+    h1 {
+      color: red;
+      margin-bottom: 40px;
+    }
+
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      text-align: left;
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      background-color: white;
+      color: black;
+      font-weight: bold;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: red;
+      color: white;
+    }
+
+    .home-link {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 30px;
+      background-color: white;
+      color: black;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .home-link:hover {
+      background-color: red;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>Order Online</h1>
+
+  <form>
+  
+	
+    <label for="pizza">Choose Your Pizza:</label>
+    <select id="pizza" name="pizza">
+      <option>Small Cheese - $8.99</option>
+      <option>Medium Pepperoni - $10.99</option>
+      <option>Large Supreme - $13.99</option>
+    </select>
+	
+	   <label>Extra Toppings ($1.50 each):</label>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="topping" value="Mushrooms"> Mushrooms</label>
+      <label><input type="checkbox" name="topping" value="Olives"> Olives</label>
+      <label><input type="checkbox" name="topping" value="Sausage"> Sausage</label>
+    </div>
+	<br>
+
+    <label for="wings">Add Wings?</label>
+    <select id="wings" name="wings">
+      <option>None</option>
+      <option>6 Wings - Buffalo</option>
+      <option>12 Wings - BBQ</option>
+	 
+    </select>
+	<label for="sandwich">Add a Sandwich?</label>
+    <select id="sandwich" name="sandwich">
+      <option>None</option>
+      <option>Meatball Sub - $7.99</option>
+      <option>Italian Hoagie - $8.49</option>
+      <option>Veggie Delight - $7.49</option>
+    </select>
+
+
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label for="phone">Phone Number:</label>
+    <input type="text" id="phone" placeholder="(555) 123-4567">
+
+    <button type="submit">Place Order</button>
+  </form>
+
+  <a href="index.html" class="home-link">⬅ Back to Home</a>
+</body>
+</html>
